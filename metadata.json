@@ -1,0 +1,6 @@
+{
+  "name": "Carteira de Ações e FIIs",
+  "description": "Gerenciador de investimentos com preço médio, cotações em tempo real via Yahoo Finance, gráficos de rentabilidade e exportação em Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
